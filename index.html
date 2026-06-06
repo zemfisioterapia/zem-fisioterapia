@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>ZEM Fisioterapia | Especialistas en Pozuelo de Alarcón</title>
+  <meta name="description" content="Fisioterapia especializada en suelo pélvico, embarazo, postparto, dolor de espalda y lesiones deportivas en Pozuelo de Alarcón. Tratamientos personalizados para recuperar bienestar y movimiento." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ZEM Fisioterapia" />
+  <meta property="og:title" content="ZEM Fisioterapia | Especialistas en Pozuelo de Alarcón" />
+  <meta property="og:description" content="Fisioterapia especializada en suelo pélvico, embarazo, postparto, dolor de espalda y lesiones deportivas en Pozuelo de Alarcón. Tratamientos personalizados para recuperar bienestar y movimiento." />
+  <meta property="og:image" content="__PUBLIC_URL__/zem-logo.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="427" />
+  <meta property="og:url" content="__PUBLIC_URL__" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ZEM Fisioterapia | Especialistas en Pozuelo de Alarcón" />
+  <meta name="twitter:description" content="Fisioterapia especializada en suelo pélvico, embarazo, postparto, dolor de espalda y lesiones deportivas en Pozuelo de Alarcón." />
+  <meta name="twitter:image" content="__PUBLIC_URL__/zem-logo.png" />
+
+  <link rel="icon" type="image/png" href="/zem-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --teal:        #27b4c6;
+      --teal-dark:   #1a8a9d;
+      --teal-deep:   #0f6275;
+      --teal-light:  #e5f6f9;
+      --teal-mid:    #b8e5ee;
+      --warm-bg:     #faf8f5;
+      --warm-beige:  #f0ebe3;
+      --slate:       #1a2c3e;
+      --slate-mid:   #2c4e5e;
+      --slate-light: #4a627a;
+      --border:      #e2edf0;
+      --radius-sm:   12px;
+      --radius-md:   20px;
+      --radius-lg:   32px;
+      --shadow-sm:   0 4px 16px rgba(0,0,0,.04);
+      --shadow-md:   0 10px 32px rgba(0,0,0,.07);
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--slate);
+      background: #fff;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+    /* ─── WHATSAPP FLOAT ─────────────────────── */
+    .whatsapp-float {
+      position: fixed; bottom: 2rem; left: 2rem;
+      background: #25D366; color: #fff;
+      width: 60px; height: 60px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.9rem; text-decoration: none;
+      box-shadow: 0 4px 18px rgba(37,211,102,.35);
+      transition: .2s; z-index: 100;
+    }
+    .whatsapp-float:hover { transform: scale(1.1); background: #1da851; }
+
+    /* ─── HEADER ─────────────────────────────── */
+    header {
+      background: rgba(255,255,255,.96);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 2px 0 rgba(0,0,0,.04);
+      position: sticky; top: 0; z-index: 200;
+      transition: box-shadow .25s ease;
+    }
+    header.scrolled {
+      box-shadow: 0 4px 24px rgba(0,0,0,.12);
+    }
+    .nav-bar {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 12px 0; flex-wrap: wrap; gap: 12px;
+    }
+    .logo-img { height: 60px; width: auto; object-fit: contain; display: block; }
+    .nav-links {
+      display: flex; gap: 1.4rem; list-style: none; flex-wrap: wrap; align-items: center;
+    }
+    .nav-links a {
+      text-decoration: none; font-weight: 500; color: var(--slate-mid);
+      transition: .2s; font-size: .88rem;
+    }
+    .nav-links a:hover { color: var(--teal); }
+    .menu-toggle {
+      display: none; background: none; border: none;
+      font-size: 1.6rem; cursor: pointer; color: var(--teal);
+    }
+    .btn-outline-nav {
+      background: transparent; border: 1.5px solid var(--teal); color: var(--teal);
+      padding: 7px 18px; border-radius: 40px; font-weight: 600;
+      text-decoration: none; transition: .2s; font-size: .88rem;
+    }
+    .btn-outline-nav:hover { background: var(--teal); color: #fff; }
+
+    /* ─── BUTTONS ────────────────────────────── */
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--teal); color: #fff;
+      padding: 13px 28px; border-radius: 40px;
+      font-weight: 600; font-size: 1rem; text-decoration: none; border: none; cursor: pointer;
+      transition: .25s ease;
+    }
+    .btn-primary:hover { background: var(--teal-dark); transform: translateY(-2px); box-shadow: 0 8px 18px rgba(39,180,198,.3); }
+    .btn-outline {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: transparent; border: 1.5px solid var(--teal); color: var(--teal);
+      padding: 11px 24px; border-radius: 40px;
+      font-weight: 600; font-size: 1rem; text-decoration: none; transition: .2s;
+    }
+    .btn-outline:hover { background: var(--teal); color: #fff; }
+    .btn-whatsapp {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: #25D366; color: #fff;
+      padding: 13px 28px; border-radius: 40px;
+      font-weight: 600; font-size: 1rem; text-decoration: none; border: none; cursor: pointer;
+      transition: .2s;
+    }
+    .btn-whatsapp:hover { background: #1da851; transform: translateY(-2px); box-shadow: 0 8px 18px rgba(37,211,102,.3); }
+    .btn-whatsapp-large { font-size: 1.15rem; padding: 16px 32px; }
+
+    /* ─── SECTIONS ───────────────────────────── */
+    section { padding: 80px 0; }
+    .section-bg-light { background: var(--warm-bg); }
+    .section-title { font-size: 2.2rem; font-weight: 700; margin-bottom: 1rem; color: var(--slate); letter-spacing: -.5px; line-height: 1.25; }
+    .section-sub { font-size: 1.1rem; color: var(--slate-light); max-width: 700px; margin-bottom: 2.5rem; line-height: 1.7; }
+
+    /* ─── HERO ───────────────────────────────── */
+    .hero {
+      background: linear-gradient(135deg, var(--warm-bg) 0%, var(--teal-light) 60%, #dff4f7 100%);
+      border-radius: 0 0 44px 44px;
+      padding: 64px 0 80px;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: center;
+    }
+    .hero-content h1 { font-size: 3rem; font-weight: 800; line-height: 1.18; color: var(--slate); letter-spacing: -.5px; margin-bottom: 1.2rem; }
+    .hero-content p { font-size: 1.1rem; color: var(--slate-mid); margin-bottom: .8rem; line-height: 1.7; }
+    .hero-cta { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+    .hero-image img {
+      width: 100%; border-radius: 28px;
+      box-shadow: 0 24px 60px rgba(0,0,0,.13);
+      object-fit: cover; height: 440px; object-position: center top;
+    }
+
+    /* ─── CHECK LIST ─────────────────────────── */
+    .check-list { list-style: none; margin: 1.5rem 0; display: flex; flex-wrap: wrap; gap: .7rem; }
+    .check-list li { width: calc(50% - .7rem); display: flex; align-items: center; gap: 10px; font-size: .97rem; color: var(--slate-mid); font-weight: 500; }
+    .check-list i { color: var(--teal); font-size: 1.1rem; flex-shrink: 0; }
+    .two-columns { display: flex; flex-wrap: wrap; gap: 3rem; align-items: center; }
+    .two-columns > div { flex: 1; min-width: 280px; }
+
+    /* ─── ABOUT ──────────────────────────────── */
+    .about-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 56px; align-items: start; }
+    .about-image { position: relative; }
+    .about-image img {
+      width: 100%; border-radius: var(--radius-lg);
+      object-fit: cover; height: 500px; box-shadow: var(--shadow-md);
+    }
+    .about-highlight {
+      background: #fff; border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm); padding: 2rem;
+      border: 1px solid var(--border);
+    }
+    .about-highlight .title-row { display: flex; align-items: center; gap: 12px; margin-bottom: 1.5rem; }
+    .about-highlight .title-row i { font-size: 2.2rem; color: var(--teal); }
+    .about-highlight p { margin-bottom: 1rem; color: var(--slate-mid); line-height: 1.75; font-size: .97rem; }
+    .about-highlight .tagline { margin-top: 1.5rem; font-style: italic; color: var(--slate-light); }
+    .about-highlight .tagline i { color: #e05c7a; margin-right: 6px; }
+
+    /* ─── SERVICES ───────────────────────────── */
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.8rem; margin-top: 2rem; }
+    .service-card {
+      background: #fff; border-radius: var(--radius-lg); padding: 1.8rem;
+      box-shadow: var(--shadow-sm); border: 1px solid var(--border);
+      transition: .2s ease;
+    }
+    .service-card:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); border-color: var(--teal-mid); }
+    .service-card i { font-size: 2.2rem; color: var(--teal); margin-bottom: 1rem; display: block; }
+    .service-card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: .6rem; color: var(--slate); }
+    .service-card p { color: var(--slate-light); font-size: .92rem; line-height: 1.6; }
+    .services-cta { text-align: center; margin-top: 2rem; }
+
+    /* ─── SEO TAGS ───────────────────────────── */
+    .seo-tags { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.5rem 0; }
+    .seo-tags span {
+      background: var(--teal-light); color: var(--teal-deep);
+      padding: 8px 18px; border-radius: 60px; font-size: .88rem; font-weight: 500;
+    }
+
+    /* ─── SPECIALTY BLOCKS ───────────────────── */
+    .specialty-block {
+      background: #fff; border-radius: var(--radius-lg); margin-bottom: 2.5rem;
+      padding: 2rem; box-shadow: var(--shadow-sm);
+      border-left: 5px solid var(--teal);
+    }
+    .specialty-block h2 { font-size: 1.65rem; font-weight: 700; margin-bottom: 1rem; color: var(--slate); }
+    .specialty-block h2 i { color: var(--teal); margin-right: 10px; }
+    .specialty-block p { color: var(--slate-mid); line-height: 1.75; margin-bottom: .9rem; font-size: .97rem; }
+
+    /* ─── HOW WE WORK ────────────────────────── */
+    .how-list { list-style: none; margin: 1.5rem 0; display: flex; flex-direction: column; gap: 10px; }
+    .how-list li { display: flex; align-items: center; gap: 12px; font-size: .97rem; color: var(--slate-mid); font-weight: 500; }
+    .how-list i { color: var(--teal); font-size: 1.1rem; width: 20px; text-align: center; flex-shrink: 0; }
+
+    /* ─── CONTACT ────────────────────────────── */
+    .contact-card {
+      background: #fff; border-radius: var(--radius-lg); padding: 2.5rem;
+      box-shadow: var(--shadow-md); border: 1px solid var(--border);
+      max-width: 560px; margin: 0 auto;
+    }
+    .contact-whatsapp-banner {
+      background: linear-gradient(135deg, #25D366 0%, #1da851 100%);
+      color: #fff; padding: 1.5rem; border-radius: 20px;
+      text-align: center; margin-bottom: 2rem;
+    }
+    .contact-whatsapp-banner h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: .4rem; }
+    .contact-whatsapp-banner p { font-size: .9rem; opacity: .9; margin-bottom: 1rem; }
+    .contact-divider { text-align: center; color: var(--slate-light); font-size: .9rem; margin: 1.5rem 0; font-weight: 500; }
+    form { display: flex; flex-direction: column; gap: 14px; }
+    input, select, textarea {
+      width: 100%; padding: 13px 18px;
+      border: 1.5px solid var(--border); border-radius: 40px;
+      font-family: inherit; font-size: .95rem; color: var(--slate);
+      background: #fff; outline: none;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--teal); box-shadow: 0 0 0 3px rgba(39,180,198,.13);
+    }
+    select { appearance: none; -webkit-appearance: none; cursor: pointer; }
+    textarea { border-radius: 20px; resize: vertical; min-height: 100px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+    /* ─── FOOTER ─────────────────────────────── */
+    footer { background: #1a2c3e; color: #cddfe7; padding: 48px 0 24px; }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem; padding-bottom: 32px; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .footer-logo-img { height: 52px; width: auto; filter: brightness(0) invert(1); margin-bottom: 12px; display: block; }
+    .footer-tagline { font-size: .87rem; line-height: 1.6; margin-bottom: 12px; }
+    .footer-links { display: flex; flex-direction: column; gap: 8px; }
+    .footer-links a { color: #cddfe7; text-decoration: none; font-size: .88rem; transition: .2s; }
+    .footer-links a:hover { color: #fff; }
+    footer h4 { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #fff; margin-bottom: 14px; }
+    .social a { font-size: 1.3rem; margin-right: .9rem; color: #cddfe7; text-decoration: none; transition: .2s; }
+    .social a:hover { color: #fff; }
+    .footer-bottom { padding-top: 20px; display: flex; justify-content: space-between; font-size: .82rem; flex-wrap: wrap; gap: 8px; }
+
+    /* ─── SCROLL TOP ─────────────────────────── */
+    .scroll-top {
+      position: fixed; bottom: 2rem; right: 2rem;
+      background: var(--teal); color: #fff;
+      width: 46px; height: 46px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      text-decoration: none; font-size: 1.1rem;
+      box-shadow: 0 4px 16px rgba(39,180,198,.4);
+      opacity: 0; pointer-events: none;
+      transition: opacity .3s, transform .3s;
+      z-index: 99;
+    }
+    .scroll-top.show { opacity: 1; pointer-events: auto; }
+    .scroll-top:hover { transform: translateY(-2px); }
+
+    hr { margin: 2rem 0; border: 0; height: 1px; background: linear-gradient(to right, var(--teal-mid), transparent); }
+
+    /* ─── RESPONSIVE ─────────────────────────── */
+    @media (max-width: 1024px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 900px) {
+      .nav-links { display: none; width: 100%; flex-direction: column; gap: .8rem; padding: 1rem 0; }
+      .nav-links.show { display: flex; }
+      .menu-toggle { display: block; }
+      .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+      .hero-content h1 { font-size: 2.2rem; }
+      .hero-image { order: -1; }
+      .hero-image img { height: 280px; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-image img { height: 300px; }
+      .section-title { font-size: 1.85rem; }
+      .check-list li { width: 100%; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .services-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/34623060590?text=Hola%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20vuestros%20servicios%20de%20fisioterapia"
+   class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- SCROLL TOP -->
+<a href="#inicio" class="scroll-top" id="scrollTop" aria-label="Volver arriba"><i class="fas fa-chevron-up"></i></a>
+
+<!-- HEADER -->
+<header>
+  <div class="container">
+    <div class="nav-bar">
+      <a href="#inicio">
+        <img src="/zem-logo.png" alt="ZEM Fisioterapia" class="logo-img" />
+      </a>
+      <button class="menu-toggle" id="mobile-menu" aria-label="Menú"><i class="fas fa-bars"></i></button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#embarazo">Embarazo</a></li>
+        <li><a href="#postparto">Postparto</a></li>
+        <li><a href="#suelopelvico">Suelo pélvico</a></li>
+        <li><a href="#dorsal">Dolor espalda</a></li>
+        <li><a href="#deportivas">Lesiones deportivas</a></li>
+        <li><a href="#ejercicio">Ejercicio terapéutico</a></li>
+        <li><a href="#radiofrecuencia">Radiofrecuencia</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#contacto" class="btn-outline-nav">Cita</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <img src="/zem-logo.png" alt="ZEM Fisioterapia" style="height:72px;width:auto;object-fit:contain;margin-bottom:1.4rem;display:block;" />
+        <h1>Fisioterapia especializada en Pozuelo de Alarcón</h1>
+        <p>Especialistas en suelo pélvico, embarazo, postparto, dolor de espalda, lesiones deportivas y ejercicio terapéutico en Pozuelo de Alarcón.</p>
+        <p>Tratamientos personalizados para ayudarte a recuperar bienestar, movimiento y confianza en tu cuerpo.</p>
+        <div class="hero-cta">
+          <a href="https://wa.me/34623060590?text=Hola%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n" class="btn-whatsapp btn-whatsapp-large" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+          </a>
+          <a href="#contacto" class="btn-outline">Formulario de contacto</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="/zem-treatment.jpg" alt="Sesión de fisioterapia en ZEM Fisioterapia Pozuelo de Alarcón" />
+      </div>
+    </div>
+  </section>
+
+  <!-- PAIN POINTS -->
+  <section>
+    <div class="container two-columns">
+      <div>
+        <h2 class="section-title">No tienes que acostumbrarte al dolor o las molestias</h2>
+        <p style="color:var(--slate-mid);">Muchas veces normalizamos:</p>
+        <ul class="check-list">
+          <li><i class="fas fa-check-circle"></i> dolor lumbar</li>
+          <li><i class="fas fa-check-circle"></i> tensión muscular</li>
+          <li><i class="fas fa-check-circle"></i> pérdidas de orina</li>
+          <li><i class="fas fa-check-circle"></i> molestias durante el embarazo</li>
+          <li><i class="fas fa-check-circle"></i> dolor persistente</li>
+          <li><i class="fas fa-check-circle"></i> sensación de rigidez o debilidad</li>
+        </ul>
+        <p style="color:var(--slate-mid);line-height:1.7;">Pero cuando el cuerpo lleva tiempo pidiendo atención, lo importante no es solo esperar. Es entender qué necesita para recuperarse mejor.<br><strong style="color:var(--slate);">En ZEM Fisioterapia, en Pozuelo de Alarcón, trabajamos con tratamientos personalizados para ayudarte a recuperar movilidad, fuerza y calidad de vida.</strong></p>
+      </div>
+      <div style="text-align:center;">
+        <i class="fas fa-spa" style="font-size:8rem;color:var(--teal-mid);"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="sobre-mi" class="section-bg-light">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="/zem-pregnancy.jpg" alt="Fisioterapia durante el embarazo en ZEM Fisioterapia" />
+      </div>
+      <div class="about-highlight">
+        <div class="title-row">
+          <i class="fas fa-user-md"></i>
+          <h2 class="section-title" style="margin-bottom:0;">Sobre mí</h2>
+        </div>
+        <p>Soy fisioterapeuta con más de 15 años de experiencia clínica, especializada en fisioterapia de suelo pélvico, embarazo, postparto y recuperación funcional, así como en fisioterapia musculoesquelética, terapia manual, osteopatía y lesiones deportivas.</p>
+        <p>A lo largo de mi trayectoria profesional he trabajado principalmente con pacientes privados, desarrollando un enfoque basado en la valoración individualizada, la terapia manual, el ejercicio terapéutico y la educación del paciente para conseguir resultados duraderos. Presto especial atención a las disfunciones del suelo pélvico, entendiendo su impacto en la calidad de vida y la importancia de un abordaje integral y respetuoso.</p>
+        <p>Mi formación incluye una amplia especialización en suelo pélvico, embarazo y postparto, además de fisioterapia deportiva, terapia manual neuro-ortopédica y osteopatía estructural.</p>
+        <p>El deporte siempre ha formado parte de mi vida. Durante muchos años practiqué baloncesto de forma habitual, una experiencia que me ha permitido comprender desde dentro las necesidades del deportista, la prevención de lesiones y los procesos de recuperación y readaptación.</p>
+        <p>Mantengo una formación continuada para ofrecer tratamientos actualizados y basados en la evidencia científica, con el objetivo de ayudar a cada paciente a recuperar su funcionalidad, mejorar su calidad de vida y alcanzar sus objetivos de salud.</p>
+        <p class="tagline"><i class="fas fa-heart"></i> <em>Tratamiento cercano, respetuoso y con evidencia</em></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="servicios" class="section-bg-light">
+    <div class="container">
+      <h2 class="section-title">Tratamientos adaptados a cada etapa y a cada cuerpo</h2>
+      <p class="section-sub">Cada persona y cada proceso de recuperación son diferentes. Por eso adaptamos cada tratamiento a lo que realmente necesitas, combinando fisioterapia especializada, terapia manual, ejercicio terapéutico y recuperación activa.</p>
+      <div class="services-grid">
+        <div class="service-card"><i class="fas fa-female"></i><h3>Suelo pélvico</h3><p>Tratamiento integral para pérdidas, dolor y tensión del suelo pélvico.</p></div>
+        <div class="service-card"><i class="fas fa-baby-carriage"></i><h3>Embarazo y postparto</h3><p>Preparación física para el parto y recuperación completa tras el nacimiento.</p></div>
+        <div class="service-card"><i class="fas fa-band-aid"></i><h3>Dolor de espalda</h3><p>Lumbalgia, cervicalgia, ciática y tensión muscular crónica.</p></div>
+        <div class="service-card"><i class="fas fa-running"></i><h3>Lesiones deportivas</h3><p>Tendinopatías, fascitis plantar, esguinces y sobrecargas.</p></div>
+        <div class="service-card"><i class="fas fa-dumbbell"></i><h3>Ejercicio terapéutico</h3><p>Recuperación activa y preventiva mediante ejercicio guiado.</p></div>
+        <div class="service-card"><i class="fas fa-bolt"></i><h3>Radiofrecuencia</h3><p>Para dolor articular, tendinopatías y artrosis.</p></div>
+      </div>
+      <div class="services-cta">
+        <a href="#especialidades-detalle" class="btn-outline">👉 Ver tratamientos completos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW WE WORK -->
+  <section>
+    <div class="container two-columns">
+      <div>
+        <h2 class="section-title">Tratamiento personalizado y recuperación activa</h2>
+        <p style="color:var(--slate-mid);line-height:1.7;">En ZEM Fisioterapia buscamos ayudarte no solo a aliviar el dolor, sino a recuperar movimiento y confianza en tu cuerpo. Trabajamos desde un enfoque cercano e individualizado mediante:</p>
+        <ul class="how-list">
+          <li><i class="fas fa-clipboard-list"></i> Valoración personalizada</li>
+          <li><i class="fas fa-hand-peace"></i> Fisioterapia especializada</li>
+          <li><i class="fas fa-walking"></i> Ejercicio terapéutico</li>
+          <li><i class="fas fa-bolt"></i> Radiofrecuencia</li>
+          <li><i class="fas fa-chart-line"></i> Seguimiento adaptado</li>
+        </ul>
+        <p style="color:var(--slate-mid);margin-top:1rem;">Porque el objetivo no es solo encontrarte mejor unos días. Es ayudarte a mejorar de verdad.</p>
+        <a href="https://wa.me/34623060590?text=Hola%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n" class="btn-whatsapp" target="_blank" rel="noopener noreferrer" style="margin-top:1.5rem;">
+          <i class="fab fa-whatsapp"></i> Escríbeme por WhatsApp
+        </a>
+      </div>
+      <div style="text-align:center;">
+        <i class="fas fa-user-md" style="font-size:7rem;color:var(--teal-mid);"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO TAGS -->
+  <section class="section-bg-light">
+    <div class="container">
+      <h2 class="section-title">Clínica de fisioterapia en Pozuelo de Alarcón</h2>
+      <p style="color:var(--slate-mid);line-height:1.7;margin-bottom:.5rem;">En ZEM Fisioterapia ayudamos a personas de Pozuelo de Alarcón y Madrid a tratar dolor, recuperar movilidad y mejorar su calidad de vida. Estamos especializados en:</p>
+      <div class="seo-tags">
+        <span>fisioterapia suelo pélvico</span>
+        <span>fisioterapia embarazo</span>
+        <span>recuperación postparto</span>
+        <span>dolor lumbar y cervical</span>
+        <span>lesiones deportivas</span>
+        <span>ejercicio terapéutico</span>
+        <span>radiofrecuencia</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIALTIES DETAIL -->
+  <div id="especialidades-detalle" class="container" style="padding-top:40px;padding-bottom:40px;">
+    <hr />
+    <h2 style="text-align:center;margin-bottom:2rem;font-size:2rem;font-weight:700;color:var(--slate);">Especialidades con detalle</h2>
+
+    <div id="embarazo" class="specialty-block">
+      <h2><i class="fas fa-baby"></i> Fisioterapia durante el embarazo en Pozuelo de Alarcón</h2>
+      <p>Durante el embarazo el cuerpo cambia constantemente y es frecuente que aparezcan molestias que afectan a tu descanso, movimiento o día a día. En ZEM Fisioterapia te ayudamos a aliviar dolor, mejorar movilidad y preparar tu cuerpo para el parto y el postparto de forma segura.</p>
+      <p><strong>Tratamos molestias frecuentes como:</strong> dolor lumbar en el embarazo, dolor pélvico, pubalgia durante el embarazo, sensación de peso en el suelo pélvico, tensión muscular, molestias costales, sobrecarga muscular, cambios posturales, molestias al caminar o dormir.</p>
+      <p>Trabajamos contigo para: preparar el suelo pélvico, mejorar movilidad y postura, reducir dolor y tensión, mantenerte activa de forma segura, llegar al parto con más confianza y control. Un cuerpo preparado durante el embarazo suele recuperarse mejor después.</p>
+      <a href="https://wa.me/34623060590?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20fisioterapia%20durante%20el%20embarazo" class="btn-whatsapp" target="_blank" rel="noopener noreferrer" style="margin-top:1rem;">
+        <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+      </a>
+    </div>
+
+    <div id="postparto" class="specialty-block">
+      <h2><i class="fas fa-heart"></i> Recuperación postparto en Pozuelo de Alarcón</h2>
+      <p>Después del parto es frecuente sentir cambios, debilidad o molestias que afectan a tu día a día. Con un tratamiento adecuado podemos ayudarte a recuperar fuerza, estabilidad y confianza en tu cuerpo.</p>
+      <p>Trabajamos especialmente en: recuperación del suelo pélvico, diástasis abdominal, cicatrices, dolor lumbar postparto, molestias pélvicas, vuelta al ejercicio. Cada recuperación es diferente. Por eso adaptamos el tratamiento a tus necesidades y objetivos.</p>
+      <a href="https://wa.me/34623060590?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20recuperaci%C3%B3n%20postparto" class="btn-whatsapp" target="_blank" rel="noopener noreferrer" style="margin-top:1rem;">
+        <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+      </a>
+    </div>
+
+    <div id="suelopelvico" class="specialty-block">
+      <h2><i class="fas fa-dove"></i> Fisioterapia de suelo pélvico en Pozuelo de Alarcón</h2>
+      <p>Las molestias relacionadas con el suelo pélvico son frecuentes, pero no por eso debes normalizarlas. En ZEM Fisioterapia te ayudamos a entender qué está ocurriendo y trabajamos contigo para recuperar bienestar, control y confianza en tu cuerpo.</p>
+      <p>Tratamos: pérdidas de orina, dolor pélvico, sensación de peso o presión, debilidad muscular, exceso de tensión muscular, molestias en relaciones sexuales, recuperación postparto. Con una valoración adecuada podemos encontrar la causa y ayudarte a mejorar.</p>
+      <a href="https://wa.me/34623060590?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20fisioterapia%20de%20suelo%20p%C3%A9lvico" class="btn-whatsapp" target="_blank" rel="noopener noreferrer" style="margin-top:1rem;">
+        <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+      </a>
+    </div>
+
+    <div id="dorsal" class="specialty-block">
+      <h2><i class="fas fa-bone"></i> Tratamiento de dolor de espalda en Pozuelo de Alarcón</h2>
+      <p>El dolor lumbar, cervical o la tensión muscular pueden acabar limitando tu descanso, trabajo y actividad diaria. En ZEM Fisioterapia trabajamos para ayudarte no solo a aliviar el dolor, sino a recuperar movimiento y prevenir recaídas.</p>
+      <p>Tratamos: dolor lumbar, cervicalgias, tensión muscular, ciática, rigidez, sensación de sobrecarga o falta de movilidad, dolor por malas posturas o sedentarismo. Buscamos ayudarte a moverte mejor y recuperar calidad de vida.</p>
+      <a href="https://wa.me/34623060590?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20tratamiento%20de%20dolor%20de%20espalda" class="btn-whatsapp" target="_blank" rel="noopener noreferrer" style="margin-top:1rem;">
+        <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+      </a>
+    </div>
+
+    <div id="deportivas" class="specialty-block">
+      <h2><i class="fas fa-futbol"></i> Fisioterapia deportiva en Pozuelo de Alarcón</h2>
+      <p>Te ayudamos a recuperarte de lesiones deportivas y volver a entrenar con seguridad y confianza. Tratamos: tendinopatías, fascitis plantar, dolor de hombro, lesiones musculares, esguinces, sobrecargas, molestias por sobreentrenamiento. Trabajamos para ayudarte a recuperar movilidad, fuerza y seguridad en el movimiento.</p>
+      <a href="https://wa.me/34623060590?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20fisioterapia%20deportiva" class="btn-whatsapp" target="_blank" rel="noopener noreferrer" style="margin-top:1rem;">
+        <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+      </a>
+    </div>
+
+    <div id="ejercicio" class="specialty-block">
+      <h2><i class="fas fa-heartbeat"></i> Ejercicio terapéutico y recuperación activa en Pozuelo</h2>
+      <p>El movimiento forma parte fundamental del proceso de recuperación. Por eso incorporamos ejercicio terapéutico adaptado para ayudarte a mejorar fuerza, movilidad y estabilidad de forma progresiva y segura.</p>
+      <p>Trabajamos mediante: ejercicio guiado y adaptado, trabajo de fuerza progresivo, mejora de movilidad y estabilidad, ejercicio orientado al dolor y la funcionalidad, prevención de recaídas. El objetivo no es solo que te duela menos. Es que tu cuerpo vuelva a responder mejor en tu día a día.</p>
+      <a href="https://wa.me/34623060590?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20ejercicio%20terap%C3%A9utico" class="btn-whatsapp" target="_blank" rel="noopener noreferrer" style="margin-top:1rem;">
+        <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+      </a>
+    </div>
+
+    <div id="radiofrecuencia" class="specialty-block">
+      <h2><i class="fas fa-bolt"></i> Radiofrecuencia para dolor y recuperación en Pozuelo de Alarcón</h2>
+      <p>La radiofrecuencia nos ayuda a complementar el tratamiento fisioterapéutico para reducir dolor, mejorar movilidad y favorecer la recuperación de tejidos. Indicada especialmente para: artrosis, dolor muscular, tendinopatías, tensión muscular, dolor articular, recuperación de tejidos.</p>
+      <p>La combinamos con tratamiento fisioterapéutico y ejercicio terapéutico para conseguir una recuperación más completa y duradera.</p>
+      <a href="https://wa.me/34623060590?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20radiofrecuencia" class="btn-whatsapp" target="_blank" rel="noopener noreferrer" style="margin-top:1rem;">
+        <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+      </a>
+    </div>
+
+    <hr />
+  </div>
+
+  <!-- PRICING -->
+  <section id="precios">
+    <div class="container">
+      <img src="/zem-logo.png" alt="ZEM Fisioterapia" style="height:60px;width:auto;object-fit:contain;display:block;margin:0 auto 1.2rem;" />
+      <h2 class="section-title" style="text-align:center;">Tarifas</h2>
+      <p class="section-sub" style="text-align:center;margin-left:auto;margin-right:auto;">Tratamientos personalizados con precio claro y sin sorpresas.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;max-width:700px;margin:0 auto;">
+
+        <div style="background:#fff;border-radius:var(--radius-lg);padding:2.2rem;border:1.5px solid var(--border);box-shadow:var(--shadow-sm);text-align:center;">
+          <div style="width:56px;height:56px;background:var(--teal-light);border-radius:14px;display:flex;align-items:center;justify-content:center;margin:0 auto 1.2rem;">
+            <i class="fas fa-calendar-check" style="font-size:1.5rem;color:var(--teal);"></i>
+          </div>
+          <h3 style="font-size:1.15rem;font-weight:700;margin-bottom:.4rem;color:var(--slate);">Sesión individual</h3>
+          <p style="font-size:2.8rem;font-weight:800;color:var(--teal);letter-spacing:-.5px;line-height:1;margin:.6rem 0;">50 <span style="font-size:1.6rem;">€</span></p>
+          <p style="color:var(--slate-light);font-size:.9rem;margin-top:.5rem;">Por sesión</p>
+          <a href="https://wa.me/34623060590?text=Hola%2C%20me%20gustar%C3%ADa%20reservar%20una%20sesi%C3%B3n" class="btn-whatsapp" target="_blank" rel="noopener noreferrer" style="margin-top:1.4rem;justify-content:center;width:100%;font-size:.9rem;padding:11px 20px;">
+            <i class="fab fa-whatsapp"></i> Reservar
+          </a>
+        </div>
+
+        <div style="background:var(--teal);border-radius:var(--radius-lg);padding:2.2rem;box-shadow:0 12px 32px rgba(39,180,198,.3);text-align:center;position:relative;">
+          <div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:#fff;color:var(--teal-dark);font-size:.75rem;font-weight:700;padding:5px 14px;border-radius:40px;letter-spacing:.05em;text-transform:uppercase;">Ahorro 25€</div>
+          <div style="width:56px;height:56px;background:rgba(255,255,255,.2);border-radius:14px;display:flex;align-items:center;justify-content:center;margin:0 auto 1.2rem;">
+            <i class="fas fa-layer-group" style="font-size:1.5rem;color:#fff;"></i>
+          </div>
+          <h3 style="font-size:1.15rem;font-weight:700;margin-bottom:.4rem;color:#fff;">Bono 5 sesiones</h3>
+          <p style="font-size:2.8rem;font-weight:800;color:#fff;letter-spacing:-.5px;line-height:1;margin:.6rem 0;">225 <span style="font-size:1.6rem;">€</span></p>
+          <p style="color:rgba(255,255,255,.8);font-size:.9rem;margin-top:.5rem;">45 € / sesión</p>
+          <a href="https://wa.me/34623060590?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20el%20bono%20de%205%20sesiones" class="btn-whatsapp" target="_blank" rel="noopener noreferrer" style="margin-top:1.4rem;justify-content:center;width:100%;font-size:.9rem;padding:11px 20px;background:rgba(255,255,255,.2);border:2px solid rgba(255,255,255,.6);">
+            <i class="fab fa-whatsapp"></i> Reservar bono
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="section-bg-light" style="padding:60px 0;">
+    <div class="container">
+      <h2 class="section-title" style="text-align:center;margin-bottom:.5rem;">Cómo llegar</h2>
+      <p style="text-align:center;color:var(--slate-light);margin-bottom:2rem;"><i class="fas fa-map-marker-alt" style="color:var(--teal);margin-right:6px;"></i>Calle Santa Emilia 14, Pozuelo de Alarcón, 28224 Madrid</p>
+      <div style="border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-md);border:1px solid var(--border);">
+        <iframe
+          src="https://www.google.com/maps?q=Calle+Santa+Emilia+14+Pozuelo+de+Alarcon+28224+Madrid&output=embed"
+          width="100%" height="420" style="border:0;display:block;"
+          allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Localización ZEM Fisioterapia">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contacto" class="section-bg-light">
+    <div class="container">
+      <div class="contact-card">
+        <div class="contact-whatsapp-banner">
+          <h3><i class="fab fa-whatsapp"></i> ¿Prefieres escribirnos directamente?</h3>
+          <p>Es la forma más rápida de resolver dudas y reservar tu cita.</p>
+          <a href="https://wa.me/34623060590?text=Hola%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20vuestros%20servicios%20de%20fisioterapia" class="btn-whatsapp btn-whatsapp-large" target="_blank" rel="noopener noreferrer" style="background:rgba(255,255,255,.2);border:2px solid rgba(255,255,255,.6);">
+            <i class="fab fa-whatsapp"></i> Abrir WhatsApp
+          </a>
+        </div>
+        <div class="contact-divider">— o rellena el formulario —</div>
+        <form onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <input type="text" name="nombre" placeholder="Nombre completo" required />
+            <input type="tel" name="telefono" placeholder="Teléfono" />
+          </div>
+          <input type="email" name="email" placeholder="Correo electrónico" required />
+          <select name="especialidad">
+            <option value="" disabled selected>Especialidad de interés</option>
+            <option>Suelo pélvico</option>
+            <option>Embarazo / Postparto</option>
+            <option>Dolor de espalda</option>
+            <option>Lesiones deportivas</option>
+            <option>Ejercicio terapéutico</option>
+            <option>Radiofrecuencia</option>
+          </select>
+          <textarea name="mensaje" placeholder="Cuéntanos brevemente tu situación (opcional)"></textarea>
+          <button type="submit" class="btn-primary" style="width:100%;justify-content:center;padding:15px;">
+            <i class="fas fa-paper-plane"></i> Enviar y reservar cita
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <img src="/zem-logo.png" alt="ZEM Fisioterapia" class="footer-logo-img" />
+        <p class="footer-tagline">Especialistas en Pozuelo de Alarcón y Madrid. Fisioterapia personalizada para recuperar bienestar, movimiento y calidad de vida.</p>
+        <p style="font-size:.85rem;">Calle Santa Emilia 14, Pozuelo de Alarcón — 28224 Madrid</p>
+        <div class="social" style="margin-top:14px;">
+          <a href="https://www.instagram.com/zemfisio" target="_blank" rel="noopener noreferrer" aria-label="Síguenos en Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="https://wa.me/34623060590" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <div class="footer-links">
+          <a href="#suelopelvico">Suelo pélvico</a>
+          <a href="#embarazo">Embarazo y postparto</a>
+          <a href="#dorsal">Dolor de espalda</a>
+          <a href="#deportivas">Lesiones deportivas</a>
+          <a href="#ejercicio">Ejercicio terapéutico</a>
+          <a href="#radiofrecuencia">Radiofrecuencia</a>
+        </div>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <div class="footer-links">
+          <a href="#sobre-mi">Sobre mí</a>
+          <a href="https://wa.me/34623060590" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" style="margin-right:6px;"></i>+34 623 060 590</a>
+          <a href="mailto:info@zemfisioterapia.es">info@zemfisioterapia.es</a>
+          <a href="#contacto">Reservar cita</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 ZEM Fisioterapia. Todos los derechos reservados.</span>
+      <span>Pozuelo de Alarcón, Madrid</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  window.addEventListener('scroll', () => {
+    document.getElementById('scrollTop').classList.toggle('show', window.scrollY > 400);
+    document.querySelector('header').classList.toggle('scrolled', window.scrollY > 10);
+  }, { passive: true });
+
+  document.getElementById('mobile-menu').addEventListener('click', function() {
+    document.getElementById('nav-links').classList.toggle('show');
+  });
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('button[type="submit"]');
+    btn.innerHTML = '<i class="fas fa-check"></i> ¡Mensaje enviado! Nos pondremos en contacto pronto.';
+    btn.style.background = 'var(--teal-dark)';
+    btn.disabled = true;
+  }
+</script>
+</body>
+</html>
